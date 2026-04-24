@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>實務經歷成果展現 | 郭秦佐</title>
+    <style>
+        :root {
+            /* 調整後的質感配色 */
+            --primary-dark: #1a2a3a;    /* 深石墨藍 */
+            --accent-blue: #3498db;    /* 活潑亮藍 */
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #e4e8ed 100%);
+            --card-shadow: 0 12px 40px rgba(0,0,0,0.06);
+            --text-title: #2c3e50;
+            --text-body: #546e7a;
+            --white: #ffffff;
+        }
+
+        body { 
+            font-family: 'PingFang TC', 'Heiti TC', 'Microsoft JhengHei', sans-serif; 
+            background: var(--bg-gradient); 
+            margin: 0;
+            padding: 60px 20px;
+            color: var(--text-body);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        .gallery-container { 
+            max-width: 900px; 
+            margin: auto; 
+        }
+
+        /* 頁面標題設計優化 */
+        h1 { 
+            color: var(--primary-dark); 
+            margin-bottom: 50px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-align: center;
+            position: relative;
+        }
+
+        h1::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: var(--accent-blue);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        /* 返回按鈕優化 */
+        .back-btn { 
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 40px; 
+            text-decoration: none; 
+            color: var(--accent-blue); 
+            font-weight: 600;
+            padding: 10px 24px;
+            border: 1.5px solid var(--accent-blue);
+            border-radius: 50px;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            background: transparent;
+        }
+
+        .back-btn:hover {
+            background: var(--accent-blue);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        /* 卡片設計優化 */
+        .gallery-item { 
+            background: var(--white); 
+            margin-bottom: 60px; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        /* 照片容器優化 */
+        .stacked-photos, .single-photo {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background: #fafbfc;
+            padding: 30px;
+        }
+
+        .gallery-item img { 
+            width: 100%; 
+            height: auto;
+            max-height: 750px; 
+            object-fit: contain; 
+            display: block;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            background: #fff;
+        }
+
+        /* 文字資訊區域優化 */
+        .info { 
+            padding: 40px; 
+            text-align: left;
+            border-top: 1px solid #edf2f7;
+        }
+
+        .info h3 { 
+            color: var(--primary-dark); 
+            margin: 0 0 15px; 
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .info p { 
+            color: var(--text-body); 
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e1f0fa;
+            color: var(--accent-blue);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        /* 手機版細節調整 */
+        @media (max-width: 768px) {
+            body { padding: 30px 15px; }
+            h1 { font-size: 1.7rem; }
+            .info { padding: 25px; }
+            .stacked-photos, .single-photo { padding: 15px; }
+            .gallery-item img { max-height: 450px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <a href="index.html" class="back-btn">← 返回個人首頁</a>
+        
+        <h1>實務經歷成果展現</h1>
+
+        <div class="gallery-item">
+            <div class="stacked-photos">
+                <img src="IMG_4433.jpeg" alt="114學年度健美錦標賽獎狀">
+                <img src="CCH24157.jpeg" alt="舞台照 1">
+                <img src="CCH24143.jpeg" alt="舞台照 2">
+            </div>
+            <div class="info">
+                <span class="badge">競技體育 / 自律精神</span>
+                <h3>中華民國大專院校 114 學年度健美錦標賽</h3>
+                <p><strong>獲得名次：</strong> 男子形體 178 公分級別 — 第五名</p>
+                <p>透過高強度自律訓練與精確體態管理，最終於國家級賽事獲得佳績。此區塊採用全寬度橫向排版，完整紀錄備賽榮耀與賽場瞬間。</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="single-photo">
+                <img src="IMG_4434.png" alt="桃園淨灘行動成果">
+            </div>
+            <div class="info">
+                <span class="badge">社會責任 / 團隊協作</span>
+                <h3>管理學：海龜不哭 × 國住桃園淨灘實作專題</h3>
+                <p>將管理學理論應用於社會責任實踐，策劃並執行桃園海岸線淨化行動。紀錄影像展示了團隊溝通與解決環境問題的實作歷程。</p>
+            </div>
+        </div>
+
+        <div class="gallery-item">
+            <div class="single-photo">
+                <img src="IMG_4431.jpeg" alt="AI 學研解題實務練功房成果">
+            </div>
+            <div class="info">
+                <span class="badge">數位技能 / 邏輯分析</span>
+                <h3>AI 學研解題實務練功房</h3>
+                <p>專注於 AI 工具輔助學習與邏輯解題，展示內容包含資料結構化整理、推理應用及數位內容產出的階段性成果。</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
